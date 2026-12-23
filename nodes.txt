@@ -1,2 +1,2 @@
-tg://proxy?server=mt-hkf.suvo.top&port=8443&secret=ee8148b908c26eb1b45aeee9ce5179a33a7777772e6170706c652e636f6d
-tg://proxy?server=mt-usf.suvo.top&port=8443&secret=ee8148b908c26eb1b45aeee9ce5179a33a7777772e6170706c652e636f6d
+tg://proxy?server=mt-hkf.suvo.top&port=8443&secret=ee7d83e44902a53e8a4c45df16c493f7dc7777772e6170706c652e636f6d
+tg://proxy?server=mt-usf.suvo.top&port=8443&secret=ee7d83e44902a53e8a4c45df16c493f7dc7777772e6170706c652e636f6d
